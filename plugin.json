@@ -1,0 +1,17 @@
+{
+  "name": "ent-copyright-software-registration",
+  "displayName": "Đăng ký Bản quyền tác giả phần mềm và tác phẩm sáng tạo",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ent-copyright-software-registration",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Đăng ký Bản quyền tác giả phần mềm và tác phẩm sáng tạo - lập hồ sơ đăng ký quyền tác giả đối với chương trình máy tính (phần mềm, ứng dụng, website) | AI Skill Pháp lý DN",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ent-copyright-software-registration cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ent-copyright-software-registration"
+  ]
+}
